@@ -32,10 +32,8 @@
 | Простая окупаемость (ферротитан, без `S4`) | **1,8–2,3 года** (базовые цены) / **3,6–4,9 года** (низкие) от базового CAPEX `350 млн ₽` (`±20%` по КП) | `HYPOTHESIS` |
 | Простая окупаемость (рядовое железо `Fe`, без `S4`) | **Убыток** при низких/средних ценах (`−5 млн ₽/год` при базовых); без коммерческой окупаемости при высоких | `CALC` |
 | Бюджет 1-го этапа НИОКР (стенд `S1` + газоанализ + ЦКП) | **35–55 млн ₽** — реалистичный диапазон без пиковых КП (полный разброс **30,9–60,4 млн ₽**) | `CALC` |
-
 ## 4. Реестр документации
 
-* **Физика, экономика и альтернативы:** [docs/technology-1.md](docs/technology-1.md), [docs/alternatives-and-fallbacks.md](docs/alternatives-and-fallbacks.md), [docs/risks.md](docs/risks.md).
-* **Стенд S1 (паспорт, регламент, циклограмма):** [docs/stands/S1-MOE-anode.md](docs/stands/S1-MOE-anode.md), [docs/stands/REG-S1-commissioning.md](docs/stands/REG-S1-commissioning.md), [docs/stands/CYC-S1-PtRh-100h.md](docs/stands/CYC-S1-PtRh-100h.md), [docs/stands/S4-cryo-pyrolysis.md](docs/stands/S4-cryo-pyrolysis.md), [docs/stands/sample-prep-and-outsourcing.md](docs/stands/sample-prep-and-outsourcing.md).
-* **Закупки и сметы (Волны 1–2):** [hardware/S1-MOE/bom.md](hardware/S1-MOE/bom.md), [docs/procurement.md](docs/procurement.md), [docs/procurement/bom-summary.md](docs/procurement/bom-summary.md), [docs/procurement/TZ-S1-high-temp-furnace.md](docs/procurement/TZ-S1-high-temp-furnace.md), [docs/procurement/TZ-S1-PtRh-anode.md](docs/procurement/TZ-S1-PtRh-anode.md), [docs/procurement/TZ-CKP-analytics.md](docs/procurement/TZ-CKP-analytics.md), [docs/procurement/TZ-S1-sample-prep.md](docs/procurement/TZ-S1-sample-prep.md).
-* **Протоколы и журналы оператора:** [protocols/2026-XX-XX-S1-PtRh-100h.md](protocols/2026-XX-XX-S1-PtRh-100h.md), [protocols/forms/ACT-S1-CKP-sample-transfer.md](protocols/forms/ACT-S1-CKP-sample-transfer.md), [docs/logs/LOG-S1-charge-decarb.md](docs/logs/LOG-S1-charge-decarb.md), [docs/logs/LOG-S1-runs-incidents.md](docs/logs/LOG-S1-runs-incidents.md).
+* **Физика, риски и альтернативы:** [docs/alternatives-and-fallbacks.md](docs/alternatives-and-fallbacks.md), [docs/risks.md](docs/risks.md).
+* **Правила верификации и протокол остановки:** [CONTRIBUTING.md](CONTRIBUTING.md).
+* **Расчётные модели и автотесты:** `scripts/moe_energy.py` (энергобаланс), `scripts/moe_economics.py` (экономика ферротитана и избегнутого захоронения), `scripts/validate_repo.py` (CI-валидатор), `tests/test_moe.py`.
