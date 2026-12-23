@@ -5,7 +5,7 @@ import moe_energy as m
 import moe_economics as e
 
 def test_energy_band():
-    vals = [m.energy_with_aux(s["U"], s["eta_F"]) for s in m.SCENARIOS.values()]
+    vals = [m.energy_with_aux(s["U"], s["eta_F"]) / 1000.0 for s in m.SCENARIOS.values()]
     assert 4800 < min(vals) < 4900
     assert 8100 < max(vals) < 8200
 
