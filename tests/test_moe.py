@@ -1,3 +1,6 @@
+import sys
+sys.path.insert(0, "scripts")
+
 import moe_energy as m
 import moe_economics as e
 
